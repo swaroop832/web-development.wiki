@@ -20,7 +20,7 @@ Every Course is provided with relevant information such as instructor name, cour
 
 Selecting the course which we want to enroll by ENROLL button at each course.
 
-Selected contacts 2 course which has 24 seats left
+Selected contarcts 2 course which has 24 seats left
 
 ![](https://github.com/swaroop832/web-development/blob/master/lab%201/documentation/Screenshot%20(113).png)
 

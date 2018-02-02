@@ -32,6 +32,8 @@ The number of number seats left is reflected
 
 ![](https://github.com/swaroop832/web-development/blob/master/lab%201/documentation/Screenshot%20(115).png)
 
+![](https://github.com/swaroop832/web-development/blob/master/lab%201/documentation/Screenshot%20(117).png)
+
 
 
 

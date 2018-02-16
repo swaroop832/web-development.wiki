@@ -26,6 +26,24 @@ If we search without topic but with source, it will show the top news from the p
 
 ![](https://github.com/swaroop832/web-development/blob/master/lab%202/documentation/Screenshot%20(132).png)
 
+If we search for the topic and source
+
+![](https://github.com/swaroop832/web-development/blob/master/lab%202/documentation/Screenshot%20(124).png)
+
+![](https://github.com/swaroop832/web-development/blob/master/lab%202/documentation/Screenshot%20(125).png)
+
+Tie-Toe Game
+
+![](https://github.com/swaroop832/web-development/blob/master/lab%202/documentation/Screenshot%20(126).png)
+
+the first player is distinguished by X and the second player by O
+
+![](https://github.com/swaroop832/web-development/blob/master/lab%202/documentation/Screenshot%20(127).png)
+
+![](https://github.com/swaroop832/web-development/blob/master/lab%202/documentation/Screenshot%20(128).png)
+
+![](https://github.com/swaroop832/web-development/blob/master/lab%202/documentation/Screenshot%20(129).png)
+
 
 
 

@@ -24,6 +24,8 @@ If we search without topic but with source, it will show the top news from the p
 
 ![](https://github.com/swaroop832/web-development/blob/master/lab%202/documentation/Screenshot%20(131).png)
 
+If we click on the full article, it opens full article in the new tab.
+
 ![](https://github.com/swaroop832/web-development/blob/master/lab%202/documentation/Screenshot%20(132).png)
 
 If we search for the topic and source

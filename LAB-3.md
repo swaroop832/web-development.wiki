@@ -22,7 +22,7 @@ I have created a JSON file and wrote tweets data into the file.
 
 ![](https://github.com/swaroop832/web-development/blob/master/lab3/documentation/Screenshot%20(142).png)
 
-I have JSON file to represent the data through D3.JS library
+I used JSON file to represent the data through D3.JS library
 
 ![](https://github.com/swaroop832/web-development/blob/master/lab3/documentation/Screenshot%20(145).png)
 

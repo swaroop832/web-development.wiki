@@ -25,6 +25,8 @@ On Clicking Register, it navigates to the Registration page
 
 ![](https://github.com/swaroop832/web-development/blob/master/lab%204/documentation/Screenshot%20(164).png)
 
+On Clicking Continue with Facebook button, it asks for the login details of Facebook.
+
 ![](https://github.com/swaroop832/web-development/blob/master/lab%204/documentation/Screenshot%20(157).png)
 
 ![](https://github.com/swaroop832/web-development/blob/master/lab%204/documentation/Screenshot%20(158).png)

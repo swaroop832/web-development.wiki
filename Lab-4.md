@@ -6,7 +6,7 @@
 
 ![](https://github.com/swaroop832/web-development/blob/master/lab%204/documentation/Screenshot%20(159).png)
 
-2)On Signing in it will navigate to Sign in Page, On Sign in I provide two may login such as manual login and social login
+2)On Signing in it will navigate to Sign in Page, On Sign-in page it is provided with two may logins such as manual login and social login
 
 ![](https://github.com/swaroop832/web-development/blob/master/lab%204/documentation/Screenshot%20(152).png)
 

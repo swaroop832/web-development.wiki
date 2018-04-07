@@ -10,6 +10,8 @@
 
 ![](https://github.com/swaroop832/web-development/blob/master/lab%204/documentation/Screenshot%20(152).png)
 
+![](https://github.com/swaroop832/web-development/blob/master/lab%204/documentation/Screenshot%20(163).png)
+
 ![](https://github.com/swaroop832/web-development/blob/master/lab%204/documentation/Screenshot%20(160).png)
 
 ![](https://github.com/swaroop832/web-development/blob/master/lab%204/documentation/Screenshot%20(161).png)
@@ -20,6 +22,8 @@ On Clicking Register, it navigates to the Registration page
 ![](https://github.com/swaroop832/web-development/blob/master/lab%204/documentation/Screenshot%20(154).png)
 
 ![](https://github.com/swaroop832/web-development/blob/master/lab%204/documentation/Screenshot%20(159).png)
+
+![](https://github.com/swaroop832/web-development/blob/master/lab%204/documentation/Screenshot%20(164).png)
 
 ![](https://github.com/swaroop832/web-development/blob/master/lab%204/documentation/Screenshot%20(157).png)
 

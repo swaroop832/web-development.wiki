@@ -12,6 +12,8 @@
 
 ![](https://github.com/swaroop832/web-development/blob/master/lab%204/documentation/Screenshot%20(160).png)
 
+![](https://github.com/swaroop832/web-development/blob/master/lab%204/documentation/Screenshot%20(161).png)
+
 
 On Clicking Register, it navigates to the Registration page
 

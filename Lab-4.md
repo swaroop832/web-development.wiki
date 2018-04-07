@@ -33,7 +33,7 @@ The homepage is provided with calendar, settings, and logout button
 
 ![](https://github.com/swaroop832/web-development/blob/master/lab%204/documentation/Screenshot%20(158).png)
 
-![](https://github.com/swaroop832/web-development/blob/master/lab%204/documentation/Screenshot%20(164).png)
+![](https://github.com/swaroop832/web-development/blob/master/lab%204/documentation/Screenshot%20(165).png)
 
 
 

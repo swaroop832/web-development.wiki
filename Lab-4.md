@@ -1,0 +1,30 @@
+# Lab Assignment 1
+
+1) Created a page with the sign in and Register button
+
+![](https://github.com/swaroop832/web-development/blob/master/lab%204/documentation/Screenshot%20(150).png)
+
+![](https://github.com/swaroop832/web-development/blob/master/lab%204/documentation/Screenshot%20(158).png)
+
+2)On Signing in it will navigate to Sign in Page, On Sign in I provide two may login such as manual login and social login
+
+![](https://github.com/swaroop832/web-development/blob/master/lab%204/documentation/Screenshot%20(152).png)
+
+![](https://github.com/swaroop832/web-development/blob/master/lab%204/documentation/Screenshot%20(160).png)
+
+On Clicking Register, it navigates to the Registration page
+
+![](https://github.com/swaroop832/web-development/blob/master/lab%204/documentation/Screenshot%20(153).png)
+
+![](https://github.com/swaroop832/web-development/blob/master/lab%204/documentation/Screenshot%20(157).png)
+
+![](https://github.com/swaroop832/web-development/blob/master/lab%204/documentation/Screenshot%20(158).png)
+
+
+
+
+
+
+
+
+

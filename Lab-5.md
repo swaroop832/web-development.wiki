@@ -2,7 +2,7 @@
 
 ## Lab Assignment part 1
 
-In this part, I just modified the code which is downloaded from the box app. we used the sensor of the Android device named pedometer and I wrote the code for the todo tasks.
+In this part, I just modified the code which is downloaded from the box app. I have used the sensor on the Android device named pedometer and I wrote the code for the todo tasks.
 
 ![](https://github.com/swaroop832/web-development/blob/master/lab%205/documentation/Screenshot_20180426-011152_StepCounter.jpg)
 

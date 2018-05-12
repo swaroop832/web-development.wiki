@@ -12,7 +12,7 @@
 
 ![](https://github.com/swaroop832/web-development/blob/master/lab%206/documentation/Screenshot_20180512-113353.jpg)
 
-4) When we click on Speak button, The app pronounces correctly from that we can learn pronunciations.
+4) When we click on Speak button, The app pronounces correctly, from that we can learn pronunciations.
 
 5) On clicking save button, the text is saved in SQLite.
 
